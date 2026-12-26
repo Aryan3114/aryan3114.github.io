@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Aryan Srivastava — Résumé</title><link rel="icon" href="assets/favicon.svg"><script src="profile.js" defer></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e7ebe6;color:#202922;font:15px/1.52 "Segoe UI",Arial,sans-serif}a{color:#2b552e}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:870px;margin:24px auto;padding:0 16px}.toolbar a,.toolbar button{background:#16261b;color:white;text-decoration:none;padding:10px 15px;border-radius:7px;border:0;font:600 14px Arial,sans-serif;cursor:pointer}.sheet{max-width:840px;background:white;margin:0 auto 35px;padding:43px 48px;box-shadow:0 8px 40px #203d2517}.head{border-bottom:3px solid #345c3b;padding-bottom:13px}.head h1{font-size:36px;letter-spacing:-1.7px;line-height:1.1;margin:0 0 7px;color:#163920}.head p{margin:4px 0;color:#344c39}.head .contact{font-size:12px;word-break:break-word}.section{margin-top:17px}.section h2{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:#345c3b;border-bottom:1px solid #c6d2c9;margin:0 0 8px;padding-bottom:4px}.section h3{font-size:15px;margin:8px 0 2px}.section p{margin:3px 0}.section ul{margin:3px 0;padding-left:18px}.section li{margin:3px 0}.meta{font-size:13px;color:#566f5d}.entry{break-inside:avoid}.note{color:#566f5d;font-size:12px;margin-top:16px}.print-note{max-width:840px;margin:-20px auto 30px;padding:0 16px;font-size:13px;color:#4b6251}@media(max-width:650px){.sheet{padding:23px 19px;margin:0 10px 30px}.head h1{font-size:29px}.toolbar{margin:13px auto}.section{margin-top:16px}}@page{size:A4;margin:11mm}@media print{body{background:white;font:10.5pt/1.37 Arial,sans-serif}.toolbar,.print-note{display:none}.sheet{max-width:none;margin:0;padding:0;box-shadow:none}.section{margin-top:10px}.head h1{font-size:27px}.section h2{font-size:12px;margin-bottom:5px}.section h3{font-size:12px}.meta{font-size:10px}.head{padding-bottom:8px}.note{display:none}a{text-decoration:none;color:inherit}}
+</style>
+</head>
+<body>
+<div class="toolbar"><a href="index.html">← Portfolio</a><button id="print">Print / Save PDF</button></div>
+<main class="sheet">
+<header class="head"><h1>Aryan Srivastava</h1><p><strong>AI & Data Science | Software Development</strong></p><p class="contact" id="resume-contact">Madhya Pradesh, India</p></header>
+<section class="section"><h2>Professional summary</h2><p>AI & Data Science graduate with academic and hands-on project experience in Java, React, web development, databases and applied machine learning. Completed a technical internship at DRDO exploring speaker diarization using NVIDIA NeMo. Seeking an entry-level software development, AI/ML or data-focused role.</p></section>
+<section class="section"><h2>Education</h2><h3>B.Tech — Artificial Intelligence & Data Science (2022–2026)</h3><p>LNCT Group of Colleges, Bhopal · RGPV</p></section>
+<section class="section"><h2>Technical skills</h2><p><strong>Programming:</strong> Java, JavaScript, Python (basic), SQL</p><p><strong>Web:</strong> HTML, CSS, React, Vite, Tailwind CSS, Node.js, Express, REST APIs</p><p><strong>Data / AI:</strong> MySQL, machine learning, deep learning, NVIDIA NeMo, speaker diarization</p><p><strong>Core:</strong> Data structures, OOP, DBMS, computer networks, operating systems, Git</p></section>
+<section class="section"><h2>Internship</h2><div class="entry"><h3>DRDO — Speaker Diarization Intern</h3><p class="meta">Bengaluru · July–August 2025</p><ul><li>Explored multi-speaker diarization using NVIDIA NeMo, TitaNet embeddings and MSDD.</li><li>Prepared audio, RTTM labels and manifests for AMI and VoxConverse datasets.</li><li>Conducted exploratory fine-tuning in Kaggle/Colab; documented incomplete training and computing constraints.</li></ul></div></section>
+<section class="section"><h2>Selected projects</h2><div class="entry"><h3>AI Resume Builder — Frontend prototype</h3><p>React, Vite, CSS | Built an editable résumé interface with a live preview and PDF export.</p></div><div class="entry"><h3>Employee Management System</h3><p>React, Tailwind CSS, Context API, LocalStorage | Developed role-oriented task and employee-management interfaces.</p></div><div class="entry"><h3>PDF Merger</h3><p>Node.js, Express, Multer, pdf-merger-js | Built a PDF upload and document-merging utility.</p></div><div class="entry"><h3>AI Interview Analyzer — Planned prototype</h3><p>Drafted a résumé-based interview question and assessment workflow.</p></div></section>
+
+<p class="note">Review and personalize this résumé before sending it to a recruiter.</p>
+</main>
+<p class="print-note">This is an editable résumé page. Add your contact information in profile.js before sharing, then use Print / Save PDF.</p>
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+ const p=window.PORTFOLIO;const contact=document.getElementById("resume-contact");
+ [p.email,p.linkedin,p.github].filter(Boolean).forEach(v=>contact.append(document.createTextNode(" | "+v)));
+ document.getElementById("print").addEventListener("click",()=>window.print());
+});
+</script>
+</body></html>
